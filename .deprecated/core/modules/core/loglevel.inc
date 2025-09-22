@@ -1,0 +1,6 @@
+TOOL_MICRO(trace)
+TOOL_MICRO(debug)
+TOOL_MICRO(info)
+TOOL_MICRO(warn)
+TOOL_MICRO(error)
+TOOL_MICRO(critical)
